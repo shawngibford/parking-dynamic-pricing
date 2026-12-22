@@ -1,0 +1,27 @@
+# Python environments, packaging and test tools
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage*
+htmlcov/
+
+# Machine-local configuration and credentials
+.env
+.env.*
+.DS_Store
+.idea/
+.vscode/
+.local/
+.codex/
+
+# Local simulations and intermediate renders
+runs/
+artifacts*/
+pareto_frontier.png

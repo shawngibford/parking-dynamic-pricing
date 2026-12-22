@@ -1,0 +1,27 @@
+capacity,scenario,gamma
+200,Control,0.0
+200,Demand -30%,1.0
+200,Demand +30%,1.0
+200,Sensitivity -30%,8.0
+200,Sensitivity +30%,0.0
+200,1 event day,0.0
+200,8 event days,1.0
+200,LOS -35%,0.0
+200,LOS +35%,1.0
+200,Combined slack,0.0
+200,Combined tight,120.0
+200,Mid-run surge,1.0
+60,Control,1.0
+60,Demand -30%,1.0
+60,Demand +30%,3.0
+60,Sensitivity -30%,20.0
+60,Sensitivity +30%,1.0
+60,1 event day,1.0
+60,8 event days,3.0
+60,LOS -35%,1.0
+60,LOS +35%,3.0
+60,Combined slack,0.0
+60,Combined tight,20.0
+60,Mid-run surge,3.0
+200,Equal mix,1.0
+60,Equal mix,3.0
